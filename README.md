@@ -10,3 +10,5 @@ A simple timer for managing focused work sessions.
 
 ## Purpose
 To support better time management.
+## Usage
+Start a focused work session and track how much time you spend working.
