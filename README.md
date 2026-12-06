@@ -14,3 +14,6 @@ To support better time management.
 Start a focused work session and track how much time you spend working.
 ## Project Goals
 Encourage structured and productive work sessions.
+## Key Benefits
+- Structured work sessions
+- Better productivity planning
