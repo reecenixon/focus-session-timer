@@ -17,3 +17,5 @@ Encourage structured and productive work sessions.
 ## Key Benefits
 - Structured work sessions
 - Better productivity planning
+## Future Improvements
+- Add focus session history.
