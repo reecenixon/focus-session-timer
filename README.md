@@ -19,3 +19,5 @@ Encourage structured and productive work sessions.
 - Better productivity planning
 ## Future Improvements
 - Add focus session history.
+## Usage Tips
+Take appropriate breaks between focus sessions.
