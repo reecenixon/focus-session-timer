@@ -21,3 +21,5 @@ Encourage structured and productive work sessions.
 - Add focus session history.
 ## Usage Tips
 Take appropriate breaks between focus sessions.
+## Maintenance Notes
+Check session timing and reset behavior.
